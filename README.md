@@ -1,6 +1,10 @@
 # 💕 LoveLinkUp
 **Match Makers** — A Progressive Web App (PWA) for intelligent matchmaking
 
+## Integration status
+
+See the [LoveLinkUp recovery checklist](INTEGRATION.md) before starting work. The feature overview describes intended capabilities. Check the implementation and tests for current availability.
+
 ---
 
 ## 📱 Overview
